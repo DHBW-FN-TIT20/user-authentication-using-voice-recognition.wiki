@@ -1,2 +1,2 @@
 * [Home](Home)
-  * [Beschreibung](Beschreibung)
+  * [Aufgabenstellung](Aufgabenstellung)
