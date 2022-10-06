@@ -16,4 +16,7 @@ Die Entwicklung soll final als Demonstrator im Informatiklabor anderen Studenten
 # Technologien
 * [Hidden Markov Model](https://www.youtube.com/watch?v=fX5bYmnHqqE) (HMM)
 * [Dynamic Time Warping](https://www.youtube.com/watch?v=ERKDHZyZDwA) (DTW)
-* Web-Anwendung
+* MatLab
+* JavaScript
+* NodeJS
+* (Python)
