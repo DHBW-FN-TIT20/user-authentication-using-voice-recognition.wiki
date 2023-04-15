@@ -29,4 +29,4 @@
          > Extrahieren von Stimmcharakteristiken auf Basis des menschlichen Ohrs.
       1. Linear Predictive Coding
          > Extrahieren von Stimmcharakteristiken auf Basis der menschlichen Stimmproduktion.
-   1. Neuronale Netze
+   1. Künstliche Intelligenz und Machine Learning
